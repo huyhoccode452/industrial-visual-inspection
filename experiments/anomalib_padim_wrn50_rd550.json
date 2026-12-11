@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-11T00:57:44",
+  "git_commit": "92099c3c987224df2400679d6fd2b40d90408e4f",
+  "anomalib": "2.9.0",
+  "config": {
+    "backbone": "wide_resnet50_2",
+    "layers": [
+      "layer2",
+      "layer3"
+    ],
+    "n_features": 550,
+    "patch": "cpu float64 inverse"
+  },
+  "results": {
+    "bottle": {
+      "image_AUROC": 1.0,
+      "image_F1Score": 0.9919999837875366,
+      "pixel_AUROC": 0.9831938743591309,
+      "pixel_F1Score": 0.7141586542129517
+    },
+    "cable": {
+      "image_AUROC": 0.9413419365882874,
+      "image_F1Score": 0.9060773253440857,
+      "pixel_AUROC": 0.9787775278091431,
+      "pixel_F1Score": 0.5940126776695251
+    },
+    "capsule": {
+      "image_AUROC": 0.9317910075187683,
+      "image_F1Score": 0.9686098694801331,
+      "pixel_AUROC": 0.9840500950813293,
+      "pixel_F1Score": 0.4582684636116028
+    },
+    "metal_nut": {
+      "image_AUROC": 0.9941349625587463,
+      "image_F1Score": 0.9735449552536011,
+      "pixel_AUROC": 0.957202672958374,
+      "pixel_F1Score": 0.7578621506690979
+    },
+    "screw": {
+      "image_AUROC": 0.8813281059265137,
+      "image_F1Score": 0.8999999761581421,
+      "pixel_AUROC": 0.9850484728813171,
+      "pixel_F1Score": 0.27579766511917114
+    }
+  }
+}
